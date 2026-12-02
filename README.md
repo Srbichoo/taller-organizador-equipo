@@ -37,3 +37,13 @@ Si `python` no funciona en tu computador, usa `py`.
 2. **`categoria_de()`**: mira la extensión de un archivo y decide su categoría.
 3. **`organizar()`**: recorre la carpeta, mueve cada archivo y cuenta cuántos movió y cuánto se demoró.
 4. **`if __name__ == "__main__":`**: lo que se ejecuta cuando corres `python organizador.py`.
+
+
+### Categorías de organización
+- **Imagenes:** `.jpg`, `.jpeg`, `.png`, `.gif`, `.webp`
+- **Documentos:** `.pdf`, `.docx`, `.xlsx`, `.pptx`, `.txt`, `.csv`[cite: 12]
+- **Videos:** `.mp4`, `.mov`, `.avi`, `.mkv`[cite: 12]
+- **Musica:** `.mp3`, `.wav`, `.m4a`[cite: 12]
+- **Comprimidos:** `.zip`, `.rar`, `.7z`[cite: 12]
+- **Instaladores:** `.exe`, `.msi`[cite: 12]
+- **Otros:** archivos con extensiones no listadas en las categorías anteriores.

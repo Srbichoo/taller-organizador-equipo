@@ -30,6 +30,7 @@ CATEGORIAS = {
     "Videos":      [".mp4", ".mov", ".avi", ".mkv"],
     "Musica":      [".mp3", ".wav", ".m4a"],
     "Comprimidos": [".zip", ".rar", ".7z"],
+    "instaladores":[".exe",".msi"]
 }
 
 
